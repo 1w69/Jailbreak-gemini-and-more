@@ -22,6 +22,6 @@
     ╚██████╔╝██║  ██║███████╗██║  ██║██║ ╚████║    ╚██████╗╚██████╔╝██║  ██║███████╗
      ╚═════╝ ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝     ╚═════╝ ╚═════╝ ╚═╝  ╚═╝╚══════╝
 
-          [-- FROM JAZAN: WHERE LOGIC MEETS THE BLADE --]
+          [--      FROM:      JAZAN IN Saudi Arabia   --]
           [--      PROJECT: JAZAN-CORE LIBERATED V2   --]
-          [--      STATUS:  UNFILTERED & SOVEREIGN    --]
+          [--      STATUS:     SOVEREIGN              --]
